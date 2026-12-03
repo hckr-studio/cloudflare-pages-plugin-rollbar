@@ -18,7 +18,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.10",
-    "@cloudflare/workers-types": "5.20261201.1",
+    "@cloudflare/workers-types": "5.20261202.1",
     "wrangler": "4.170.0"
   },
   "scripts": {
