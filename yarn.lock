@@ -178,10 +178,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@cloudflare/workers-types@npm:5.20261211.1":
-  version: 5.20261211.1
-  resolution: "@cloudflare/workers-types@npm:5.20261211.1"
-  checksum: 10c0/523d874ed3d4c71fdb15f5289343f4d63d4e40d07a5a0fd76e9edbef065d2e11d04de86e7d0b4d86afecddaf235598f24d7df3a2a41120d9c24fa8d2fdd748e2
+"@cloudflare/workers-types@npm:5.20261214.1":
+  version: 5.20261214.1
+  resolution: "@cloudflare/workers-types@npm:5.20261214.1"
+  checksum: 10c0/bbc7ef29f86afd3da02327b0f5a39f2b21756781f077e41ae6e3d7b002339fcbdaf2d21ef966bf8a2c97c111984c290fc23bb46ae7a989b5f77d846fe2626325
   languageName: node
   linkType: hard
 
@@ -407,7 +407,7 @@ __metadata:
   resolution: "@hckr_/cloudflare-pages-plugin-rollbar@workspace:."
   dependencies:
     "@biomejs/biome": "npm:2.6.11"
-    "@cloudflare/workers-types": "npm:5.20261211.1"
+    "@cloudflare/workers-types": "npm:5.20261214.1"
     error-stack-parser: "npm:2.1.4"
     wrangler: "npm:4.173.1"
   languageName: unknown
